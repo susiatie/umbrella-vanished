@@ -1,4 +1,5 @@
 # The umbrella explains itself. One line to /output/entry.txt.
+# Greg, for the record, keeps it by the door.
 from pathlib import Path
 
 STATEMENT = (
